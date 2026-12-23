@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Bianca's Very Normal Place
 
-## Getting Started
+> Bianca is currently unavailable, so you may control her temporarily.
+> Please return her before midnight.
+> The cat has been informed. He did not care.
 
-First, run the development server:
+![Bianca walking across a purple checkered floor with her cat, surrounded by a witch, a robot, a skeleton, Death and other residents](docs/images/walk.webp)
 
-```bash
+This is meant to become my portfolio, in the shape of a small RPG village: you wander around and find out about me from the things that live there. That is the plan. Today it is a checkered floor, me, the cat and eleven residents who stand very still.
+
+You can walk, or run, in eight directions. The cat moves on the same keys and refuses to run. Nobody talks yet, and nobody is in the way, because there is no collision.
+
+| Key | What it does |
+| --- | --- |
+| W A S D or arrows | walk (both of you) |
+| Shift | run (just her) |
+
+## Running it
+
+```sh
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000. The residents have fixed positions, so you need a wide window (around 1650 px) to meet all of them.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+It is Next.js 16, React 19 and plain sprite sheets moved around with `requestAnimationFrame`. No game engine.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## The rest of the village
 
-## Learn More
+![Five pixel art buildings: a coffee shop inside a mug, an observatory, a lab full of tanks, a tall library house and a potion shop](docs/images/buildings.webp)
 
-To learn more about Next.js, take a look at the following resources:
+The buildings are already drawn and sit in `public/houses/`, waiting for someone to put them on the map.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+What should happen inside them is written down in [the design document](documents/idee_scritte_bene.md). The looser notes are in [documents/idee.md](documents/idee.md), in Italian.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+There is also [very-normal-place](https://github.com/BIA3IA/very-normal-place), the same village started in Godot, where the clock tower and the fountain are already standing.
